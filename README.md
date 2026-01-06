@@ -51,5 +51,5 @@ combining my interest in software with systems that support better patient care 
 - LinkedIn: www.linkedin.com/in/phakamani-mnguni-19926220b
 
 #### 📂 Featured Projects
-- Netflix Clone - Django streaming platform clone with manual content management.
 - Shipping Container Management Application (Java) - A Java-based system to manage container tracking, allocation, and logistics.
+- Live DJ Streaming Platform (backend) - A real-time streaming platform where DJs broadcast live sets and interact with listeners through chat and emoji reeaction.
